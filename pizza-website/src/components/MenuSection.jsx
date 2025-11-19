@@ -46,7 +46,7 @@ const MenuSection = () => {
                 <h3 className="text-xl font-semibold text-gray-800 mb-2 group-hover:text-orange-600 transition-colors duration-300">
                   {item.name}
                 </h3>
-                <p className="text-orange-500 font-bold text-lg">{item.price}</p>
+                <p className="text-orange-500 font-bold text-lg">{item.description}</p>
               </div>
             </div>
           ))}

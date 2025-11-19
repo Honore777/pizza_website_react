@@ -1,27 +1,45 @@
 const menuItems = [
   {
     id: 1,
-    name: "Classic Margherita",
+    name: "Falafel Burger",
     image: "/images/burger.jpeg",
-    price: "$8.99",
+    description: "A crispy falafel patty layered with fresh veggies and our signature house sauce.",
   },
   {
     id: 2,
-    name: "Cheese Burger",
+    name: "Double Cheese Bacon Beef Burger",
     image: "/images/burger2.jpeg",
-    price: "$6.50",
+    description: "Juicy beef stacked with melted cheese, smoky bacon, and rich flavors in every bite.",
   },
   {
     id: 3,
-    name: "Pizza",
+    name: "AKA 47 Sandwich",
     image: "/images/pizza2.jpeg",
-    price: "$2.00",
+    description: "A bold, flavor-packed sandwich crafted to deliver a powerful, unforgettable taste.",
   },
   {
     id: 4,
-    name: "Burger",
+    name: "The Black Bean Burger",
     image: "/images/burger3.jpeg",
-    price: "$2.00",
+    description: "A wholesome black bean patty with crisp veggies and a smooth, savory finish.",
+  },
+  {
+    id: 5,
+    name: "Pepperoni Pizza",
+    image: "/images/pepperoni pizza.jpeg",
+    description: "Classic pepperoni layered over rich cheese and our perfectly baked crust.",
+  },
+  {
+    id: 6,
+    name: "Vegan Veggie Pizza",
+    image: "/images/vegan veggie pizza 2.webp",
+    description: "A vibrant mix of fresh veggies on a dairy-free base—pure, plant-powered deliciousness.",
+  },
+  {
+    id: 7,
+    name: "Veggie Pizza",
+    image: "/images/Veggie pizza.jpeg",
+    description: "A colorful blend of farm-fresh vegetables on a golden, crispy crust.",
   },
 ];
 
